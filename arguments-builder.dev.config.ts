@@ -1,13 +1,14 @@
+import metadata from "./template/boxjs.panel.dev.json" with { type: "json" };
 import { defineConfig } from "@nsnanocat/arguments-builder";
 import { moduleArgs } from "./arguments-builder.full.config.ts";
 
 export default defineConfig({
 	output: {
+		preferencePanes: [{ path: "./dist/DualSubs.Netflix.dev.PreferencePanes.json", scope: "@DualSubs.Netflix.Settings", app: { ...metadata, id: "DualSubs.Netflix" } }],
 		surge: {
 			path: "./dist/DualSubs.Netflix.dev.sgmodule",
 			template: "./template/surge.dev.handlebars",
 			transformEgern: {
-				enable: true,
 				path: "./dist/DualSubs.Netflix.dev.yaml"
 			}
 		},
@@ -29,7 +30,7 @@ export default defineConfig({
 				template: "./template/shadowrocket.dev.handlebars"
 			}
 		],
-		boxjsSettings: {
+		boxjs: {
 			path: "./dist/DualSubs.Netflix.dev.boxjs.json",
 			scope: "@DualSubs.Netflix.Settings"
 		}
