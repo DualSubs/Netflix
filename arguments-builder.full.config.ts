@@ -1,34 +1,4 @@
-import { type ArgumentItem, defineConfig } from "@nsnanocat/arguments-builder";
-
-export const output = {
-	surge: {
-		path: "./dist/DualSubs.Netflix.sgmodule",
-		transformEgern: {
-			path: "./dist/DualSubs.Netflix.yaml"
-		}
-	},
-	loon: {
-		path: "./dist/DualSubs.Netflix.plugin"
-	},
-	customItems: [
-		{
-			path: "./dist/DualSubs.Netflix.snippet",
-			template: "./template/quantumultx.handlebars"
-		},
-		{
-			path: "./dist/DualSubs.Netflix.stoverride",
-			template: "./template/stash.handlebars"
-		},
-		{
-			path: "./dist/DualSubs.Netflix.srmodule",
-			template: "./template/shadowrocket.handlebars"
-		}
-	],
-	boxjs: {
-		path: "./template/boxjs.settings.json",
-		scope: "@DualSubs.Netflix.Settings"
-	}
-};
+import type { ArgumentItem } from "@nsnanocat/arguments-builder";
 
 export const argType: ArgumentItem = {
 	key: "Type",
@@ -155,5 +125,3 @@ export const argLogLevel: ArgumentItem = {
 };
 
 export const moduleArgs: ArgumentItem[] = [argType, argLanguages0, argLanguages1, argPosition, argVendor, argShowOnly, argStorage, argLogLevel];
-
-export default defineConfig({ output: { boxjs: output.boxjs, dts: { isExported: true, path: "./src/types.d.ts" } }, args: moduleArgs });

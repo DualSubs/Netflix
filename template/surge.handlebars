@@ -6,12 +6,12 @@
 #!icon = {{@package 'icon'}}
 #!category = {{@package 'organizationName'}}
 #!date = {{now "yyyy-MM-dd HH:mm:ss"}}
-#!version = {{@package 'version'}}
+#!version = {{version}}
 #!arguments = {{{arguments}}}
 #!arguments-desc = {{{argumentsDesc}}}
 
 [Map Local]
-^https:\/\/dualsubs\.github\.io\/api\/Netflix(?:\?.*)?$ data-type=file data="https://github.com/DualSubs/Netflix/releases/download/v{{@package 'version'}}/DualSubs.Netflix.PreferencePanes.json" status-code=200 header="Content-Type:application/json; charset=utf-8|Cache-Control:no-store|X-PreferencePanes-Version:{{@package 'version'}}"
+^https:\/\/dualsubs\.github\.io\/api\/Netflix(?:\?.*)?$ data-type=file data="https://github.com/DualSubs/Netflix/releases/download/v{{version}}/DualSubs.Netflix.PreferencePanes.json" status-code=200 header="Content-Type:application/json; charset=utf-8|Cache-Control:no-store|X-PreferencePanes-Version:{{version}}"
 
 [Script]
 PreferencePanes.API = type=http-request, pattern=^https:\/\/dualsubs\.github\.io\/api\/(?:get|set|delete)(?:\?.*)?$, requires-body=1, max-size=65536, script-path=https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js

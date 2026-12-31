@@ -1,5 +1,6 @@
 # 🍿️ DualSubs: 🇳 Netflix
 
+开发版 Loon 订阅已改用 [DualSubs.Netflix.dev.lpx](https://gist.githubusercontent.com/VirgilClyne/e9cf9f1b7044c93f94c926de94bb5a7b/raw/DualSubs.Netflix.dev.lpx)。原 `.dev.plugin` 用户请重新订阅。
 
 ## 本地设置
 
